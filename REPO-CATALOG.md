@@ -8,6 +8,10 @@
 
 | Repo | Purpose |
 |------|---------|
+| `academy-cc3po-astro` |  |
+| `cc3po-ai-q1-foundations` | CC3PO AI Builders — Q1 scaffold: orientation & first principles (S1-S4) |
+| `cc3po-ai-q3-llms-agents-retrieval` | CC3PO AI Builders — Q3 scaffold: LLMs, agents & retrieval (S13-S18) |
+| `cc3po-ai-q2-neuralnets-transformers` | CC3PO AI Builders — Q2 scaffold: neural nets & transformers (S5-S12) |
 | `.github` | Default community health files for all CC3PO repositories |
 | `raicesdigitales-cc3po-astro` |  |
 | `tinez` | Tinez Fantasy Football League - 16 team dedicated league website |
@@ -16,7 +20,6 @@
 | `dontloseyourway-astro` | Don't Lose Your Way — A space for those who almost gave up and stayed |
 | `docs-cc3po-astro` |  |
 | `citadel-cc3po-astro` |  |
-| `academy-cc3po-astro` |  |
 | `audit-cc3po-astro` | Free Website Audit landing page - audit.cc3po.com |
 | `shield-cc3po-astro` |  |
 | `fortress-cc3po-astro` |  |
