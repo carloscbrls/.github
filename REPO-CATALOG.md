@@ -8,11 +8,12 @@
 
 | Repo | Purpose |
 |------|---------|
+| `podcast-cc3po-astro` |  |
+| `.github` | Default community health files for all CC3PO repositories |
 | `academy-cc3po-astro` |  |
 | `cc3po-ai-q1-foundations` | CC3PO AI Builders — Q1 scaffold: orientation & first principles (S1-S4) |
 | `cc3po-ai-q3-llms-agents-retrieval` | CC3PO AI Builders — Q3 scaffold: LLMs, agents & retrieval (S13-S18) |
 | `cc3po-ai-q2-neuralnets-transformers` | CC3PO AI Builders — Q2 scaffold: neural nets & transformers (S5-S12) |
-| `.github` | Default community health files for all CC3PO repositories |
 | `raicesdigitales-cc3po-astro` |  |
 | `tinez` | Tinez Fantasy Football League - 16 team dedicated league website |
 | `cc3po-com-redesign` |  |
@@ -25,7 +26,6 @@
 | `fortress-cc3po-astro` |  |
 | `cc3po-io-astro` |  |
 | `investors-cc3po-astro` |  |
-| `podcast-cc3po-astro` |  |
 | `stories-cc3po-astro` |  |
 | `demo-cc3po-astro` |  |
 | `glad-auto-astro` | Glad Auto Sales & Services LLC — Lodi, CA. Vehicle registration, title transfers, dealer services, salvage titles. |
